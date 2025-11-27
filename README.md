@@ -23,11 +23,13 @@ A clean and organized Hyprland configuration repository for a beautiful and func
 ### Installation
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/.hyprland.setup.git ~/.hyprland.setup
    ```
 
 2. Create symbolic links to your config directory:
+
    ```bash
    ln -sf ~/.hyprland.setup/config/hypr ~/.config/hypr
    ln -sf ~/.hyprland.setup/config/waybar ~/.config/waybar
@@ -44,18 +46,23 @@ A clean and organized Hyprland configuration repository for a beautiful and func
 ## 📝 Configuration Files
 
 ### Hyprland (`config/hypr/`)
+
 Main configuration for the Hyprland compositor. Include your keybindings, monitor setup, window rules, and startup applications here.
 
 ### Waybar (`config/waybar/`)
+
 Status bar configuration including modules for workspaces, system tray, clock, network, battery, and more.
 
 ### Wofi (`config/wofi/`)
+
 Application launcher styling and configuration.
 
 ### Kitty (`config/kitty/`)
+
 Terminal emulator theme and settings.
 
 ### Mako (`config/mako/`)
+
 Notification daemon appearance and behavior.
 
 ## 🎨 Customization
@@ -68,6 +75,7 @@ Notification daemon appearance and behavior.
 ## 🛠️ Useful Scripts
 
 Scripts in the `scripts/` directory can include:
+
 - Screenshot utilities
 - Wallpaper switchers
 - Volume/brightness controls
@@ -77,6 +85,7 @@ Scripts in the `scripts/` directory can include:
 ## 📦 Dependencies
 
 Make sure you have the following installed:
+
 - [Hyprland](https://hyprland.org/)
 - [Waybar](https://github.com/Alexays/Waybar)
 - [Wofi](https://hg.sr.ht/~scoopta/wofi)
