@@ -1,0 +1,19 @@
+# Large files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*~
+
+# Editor files
+.vscode/
+.idea/
+
+# Personal files (add your own)
+secrets/
+private/
